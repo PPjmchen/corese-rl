@@ -1,0 +1,26 @@
+# PlatformIO build output
+.pio/
+.vscode/
+
+# Training binaries
+rl_train/train
+rl_train/train.exe
+rl_train/checkpoint.h
+
+# Earlier Arduino IDE versions of the examples (not used by the tutorial)
+hello_cores3/
+pendulum_demo/
+
+# Local downloads and scratch sketches
+M5Burner-v3-beta-win-x64/
+M5Burner-v3-beta-win-x64.zip
+sketch_dec2a/
+
+# Earlier pendulum experiments (superseded by drone_demo)
+pendulum_pio/
+rl_train/
+
+# Python
+__pycache__/
+.venv/
+train/checkpoint.h

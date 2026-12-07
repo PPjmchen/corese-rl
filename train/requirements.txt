@@ -1,0 +1,2 @@
+rltools==2.2.1
+gymnasium==1.4.0
