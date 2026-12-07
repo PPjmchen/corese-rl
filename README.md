@@ -4,7 +4,7 @@ Train a neural-network policy on a server, export it with [RLtools](https://gith
 
 The demo is a 2D drone flown by the policy: touch the screen and the drone flies to your finger; tilt the board and gravity follows the real world.
 
-Tested with Windows 11 (PC) and Ubuntu 22.04 (server). Replace `<REPO_URL>` with the URL of this repository.
+Tested with Windows 11 (PC) and Ubuntu 22.04 (server).
 
 ---
 
@@ -29,7 +29,7 @@ PlatformIO builds the code and uploads it to the board.
 ### 1.2 Get the code
 
 ```powershell
-git clone <REPO_URL> cores3-rl
+git clone https://github.com/ppjmchen/corese-rl.git cores3-rl
 ```
 
 ```powershell
@@ -83,7 +83,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 Open a new shell, then get the code and install the Python packages:
 
 ```bash
-git clone <REPO_URL> cores3-rl
+git clone https://github.com/ppjmchen/corese-rl.git cores3-rl
 ```
 
 ```bash
